@@ -151,7 +151,7 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🧮</span> Calculadora abierta</a>
@@ -192,7 +192,7 @@
 </header>
 <main>
 <section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">En una frase</span>
+<span class="kicker chip">Para qué sirve este kit</span>
 <p><strong>Este kit explica y pone en funcionamiento los tres programas que la Receita Federal abrió en GitHub en noviembre de 2026:</strong> la calculadora de la CBS (el nuevo impuesto federal), del IBS (el de los estados y municipios) y del Impuesto Selectivo (el que grava productos como las bebidas y los cigarrillos), para las empresas que no pertenecen al Simples, la calculadora del Simples Nacional y el generador del PDF de la factura de servicios (DANFSe). Sirve para empresas, contadores, desarrolladores y curiosos. El kit incluye el <strong>prueba del motor oficial</strong>: la misma operación calculada en tu sistema y en el programa de la Receita, lado a lado, con la diferencia señalada. Le pides a tu IA que lea el kit y muestre el resultado. Quien no usa IA le entrega el kit al área de TI o al proveedor del sistema. No es un producto de la Receita: es un kit de INEMA hecho a partir de su código abierto (<a href="#base">ver las fuentes</a>).</p>
 <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Calculadora abierta: qué se abrió, para quién sirve, prueba del motor oficial, novedades de noviembre, cómo empezar, gratis en inema.club" loading="lazy" src="../assets/banner-grade-es.jpg" style="width:100%;display:block"/></figure>
 </div></section>
@@ -276,6 +276,57 @@
 <div class="card"><h3>📌 Para el desarrollador</h3><p>Fija la versión del motor y anota la fecha. En una semana ya salieron dos versiones y los repositorios suman 35 problemas abiertos por la comunidad.</p></div>
 </div>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, el kit y el código de la Receita son gratis. En el camino más fácil, usas Claude Code o Codex, que vienen con suscripción de pago: consulta el precio en el sitio oficial. Sin IA, tu área de TI ejecuta todo sin costo de programa. El kit no cobra por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Lee el kit, revisa lo que falta en la computadora, ejecuta los programas y explica el resultado en español. Esto consume el límite de tu plan.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>Las calculadoras de la Receita, la prueba del motor oficial y el PDF de la factura se ejecutan en tu computadora, sin gastar IA.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Ninguna API de pago. El kit solo usa internet para verificar y descargar los programas, gratis. El cálculo se hace en tu computadora.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Pegar el pedido listo en tu IA, que lee el kit y muestra el plan</td><td data-l="Quién lo hace">🧠 IA de tu suscripción</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Verificar que el código de la Receita sea el original</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Descargar, montar y poner en funcionamiento las calculadoras en la computadora</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">gratis</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Llenar la hoja de cálculo con las ventas de la empresa</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Calcular en el motor de la Receita y comparar con tu sistema</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Explicar en español el impuesto de cada ítem y el motivo</td><td data-l="Quién lo hace">🧠 IA de tu suscripción</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+</table></div>
+<p class="cu-n">Si la IA ejecuta los comandos por ti, la conversación también consume el límite del plan; los scripts en sí no llaman a la IA.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a comprobar si tu sistema calcula la CBS y el IBS igual que el programa abierto de la Receita, ítem por ítem, antes de emitir la factura. Para eso, recibes todo lo que está en la lista de abajo. El kit es gratis y funciona en tu computadora; necesita Python 3 y Java 25, y tu IA usa cada pieza cuando se lo pides.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Prueba del motor oficial</strong><span>compara la CBS y el IBS de tu sistema con los del programa de la Receita y señala los ítems con diferencia o error.</span></div></li>
+<li><div><strong>Escenarios de alícuota de la CBS</strong><span>recalcula la misma operación con las alícuotas que elijas y muestra el total de CBS e IBS de cada una.</span></div></li>
+<li><div><strong>Hoja de cálculo modelo de ventas</strong><span>recibe tus ventas, una línea por ítem, con los códigos fiscales, la base y el impuesto que calculó tu sistema.</span></div></li>
+<li><div><strong>Instalador de las calculadoras</strong><span>descarga, compila y pone en funcionamiento los programas de la Receita en tu computadora. El del PDF de la factura solo se incluye si tienes Go.</span></div></li>
+<li><div><strong>Verificación de origen</strong><span>comprueba si las versiones iniciales en el GitHub de la Receita son las mismas que están registradas en la resolución oficial.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Ejemplo oficial con error a propósito</strong><span>trae arroz, cerveza, escuela y carne con código equivocado, además de los valores de un sistema ficticio para comparar.</span></div></li>
+<li><div><strong>Compra real de supermercado</strong><span>muestra 121 líneas de una factura calculadas para enero de 2027, con CBS del 8,8% y del 11,3%.</span></div></li>
+<li><div><strong>Ejemplo del Simples Nacional</strong><span>trae una venta de R$ 1.000 lista para calcular; la respuesta del programa de la Receita también viene en el kit.</span></div></li>
+<li><div><strong>Factura de servicios ficticia y su PDF</strong><span>muestra el PDF que el generador de la Receita crea a partir de una factura de prueba, sin validez jurídica.</span></div></li>
+<li><div><strong>Para quién sirve (en portugués)</strong><span>explica los tres programas y lo que ganan la persona, la empresa, el desarrollador y el contador.</span></div></li>
+<li><div><strong>Novedades de noviembre de 2026 (en portugués)</strong><span>reúne lo que cambió en la reforma y en los programas, con fecha y enlace de la fuente.</span></div></li>
+<li><div><strong>Mediciones y trampas (en portugués)</strong><span>registra las pruebas realizadas, con resultados, tiempos, versiones y los problemas encontrados en la instalación.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap">
 <span class="chip">Cómo empezar</span>
 <h2>Pídeselo a tu IA <span class="amb">ejecutar la prueba</span></h2>

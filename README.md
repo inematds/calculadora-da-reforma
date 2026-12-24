@@ -50,6 +50,36 @@ A Receita não publica um instalador pronto: as versões no GitHub dela trazem s
 
 > **Atenção.** O código da Receita não tem efeito de lei nem suporte ao público (Portaria Cotec nº 342/2026, art. 6º). A responsabilidade pelo imposto continua de quem emite a nota. A licença MIT deixa usar o código, mas não o nome nem os símbolos da Receita para sugerir que um produto é oficial. Este kit não é oficial.
 
+## Quanto custa
+
+O guia, o kit e o código da Receita são grátis. No caminho mais fácil, você usa o Claude Code ou o Codex, que vêm com assinatura paga: confira o preço no site oficial. Sem IA, o seu TI roda tudo sem custo de programa. O kit não cobra por uso.
+
+- **🧠 IA:** Lê o kit, confere o que falta no computador, roda os programas e explica o resultado em português. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** As calculadoras da Receita, o teste do motor oficial e o PDF da nota rodam no seu computador, sem gastar IA.
+- **🔌 Serviço externo:** Nenhuma API paga. O kit só usa a internet para conferir e baixar os programas, de graça. O cálculo é feito no seu computador.
+
+## O que vem no kit
+
+Este kit serve para você conferir se o seu sistema calcula a CBS e o IBS igual ao programa aberto da Receita, item por item, antes de emitir a nota. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Teste do motor oficial](kit/scripts/teste_do_motor.py)**: compara a CBS e o IBS do seu sistema com os do programa da Receita e aponta os itens com diferença ou erro.
+- **[Cenários de alíquota da CBS](kit/scripts/teste_do_motor.py)**: recalcula a mesma operação com as alíquotas que você escolher e mostra o total de CBS e IBS de cada uma.
+- **[Planilha modelo de vendas](kit/exemplos/minhas-vendas.csv)**: recebe suas vendas, uma linha por item, com os códigos fiscais, a base e o imposto que o seu sistema calculou.
+- **[Instalador das calculadoras](kit/scripts/subir-calculadoras.sh)**: baixa, monta e liga os programas da Receita no seu computador. O do PDF da nota só entra se você tiver Go.
+- **[Conferência de origem](kit/scripts/conferir-origem.sh)**: confere se as versões iniciais no GitHub da Receita são as mesmas registradas na portaria oficial.
+
+**O que vem junto**
+
+- **[Exemplo oficial com erro de propósito](kit/exemplos/operacao-oficial.json)**: traz arroz, cerveja, escola e carne com código errado, mais os valores de um sistema fictício para comparar.
+- **[Compra real de supermercado](kit/exemplos/resposta-supermercado-janeiro-cbs-11-3.json)**: mostra 121 linhas de uma nota calculadas para janeiro de 2027, com CBS de 8,8% e de 11,3%.
+- **[Exemplo do Simples Nacional](kit/exemplos/operacao-simples.json)**: traz uma venda de R$ 1.000 pronta para calcular; a resposta do programa da Receita também vem no kit.
+- **[Nota de serviço fictícia e seu PDF](kit/exemplos/danfse-exemplo.pdf)**: mostra o PDF que o gerador da Receita cria a partir de uma nota de teste, sem validade jurídica.
+- **[Para quem serve](kit/PARA-QUEM.md)**: explica os três programas e o que ganham a pessoa, a empresa, o desenvolvedor e o contador.
+- **[Novidades de novembro de 2026](kit/NOVIDADES.md)**: reúne o que mudou na reforma e nos programas, com data e link da fonte.
+- **[Medições e armadilhas](kit/MEDICOES.md)**: registra os testes feitos, com resultados, tempos, versões e os problemas achados na instalação.
+
 ---
 
 ## Instalação técnica

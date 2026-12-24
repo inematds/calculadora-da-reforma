@@ -50,6 +50,36 @@ La Receita no publica un instalador listo: las versiones en su GitHub traen solo
 
 > **Atención.** El código de la Receita no tiene efecto de ley ni ofrece soporte al público (Portaria Cotec nº 342/2026, art. 6º). La responsabilidad por el impuesto sigue siendo de quien emite la factura. La licencia MIT permite usar el código, pero no el nombre ni los símbolos de la Receita para dar a entender que un producto es oficial. Este kit no es oficial.
 
+## Cuánto cuesta
+
+La guía, el kit y el código de la Receita son gratis. En el camino más fácil, usas Claude Code o Codex, que vienen con suscripción de pago: consulta el precio en el sitio oficial. Sin IA, tu área de TI ejecuta todo sin costo de programa. El kit no cobra por uso.
+
+- **🧠 IA:** Lee el kit, revisa lo que falta en la computadora, ejecuta los programas y explica el resultado en español. Esto consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** Las calculadoras de la Receita, la prueba del motor oficial y el PDF de la factura se ejecutan en tu computadora, sin gastar IA.
+- **🔌 Servicio externo:** Ninguna API de pago. El kit solo usa internet para verificar y descargar los programas, gratis. El cálculo se hace en tu computadora.
+
+## Qué incluye el kit
+
+Este kit te ayuda a comprobar si tu sistema calcula la CBS y el IBS igual que el programa abierto de la Receita, ítem por ítem, antes de emitir la factura. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Prueba del motor oficial](kit/scripts/teste_do_motor.py)**: compara la CBS y el IBS de tu sistema con los del programa de la Receita y señala los ítems con diferencia o error.
+- **[Escenarios de alícuota de la CBS](kit/scripts/teste_do_motor.py)**: recalcula la misma operación con las alícuotas que elijas y muestra el total de CBS e IBS de cada una.
+- **[Hoja de cálculo modelo de ventas](kit/exemplos/minhas-vendas.csv)**: recibe tus ventas, una línea por ítem, con los códigos fiscales, la base y el impuesto que calculó tu sistema.
+- **[Instalador de las calculadoras](kit/scripts/subir-calculadoras.sh)**: descarga, compila y pone en funcionamiento los programas de la Receita en tu computadora. El del PDF de la factura solo se incluye si tienes Go.
+- **[Verificación de origen](kit/scripts/conferir-origem.sh)**: comprueba si las versiones iniciales en el GitHub de la Receita son las mismas que están registradas en la resolución oficial.
+
+**Lo que viene incluido**
+
+- **[Ejemplo oficial con error a propósito](kit/exemplos/operacao-oficial.json)**: trae arroz, cerveza, escuela y carne con código equivocado, además de los valores de un sistema ficticio para comparar.
+- **[Compra real de supermercado](kit/exemplos/resposta-supermercado-janeiro-cbs-11-3.json)**: muestra 121 líneas de una factura calculadas para enero de 2027, con CBS del 8,8% y del 11,3%.
+- **[Ejemplo del Simples Nacional](kit/exemplos/operacao-simples.json)**: trae una venta de R$ 1.000 lista para calcular; la respuesta del programa de la Receita también viene en el kit.
+- **[Factura de servicios ficticia y su PDF](kit/exemplos/danfse-exemplo.pdf)**: muestra el PDF que el generador de la Receita crea a partir de una factura de prueba, sin validez jurídica.
+- **[Para quién sirve (en portugués)](kit/PARA-QUEM.md)**: explica los tres programas y lo que ganan la persona, la empresa, el desarrollador y el contador.
+- **[Novedades de noviembre de 2026 (en portugués)](kit/NOVIDADES.md)**: reúne lo que cambió en la reforma y en los programas, con fecha y enlace de la fuente.
+- **[Mediciones y trampas (en portugués)](kit/MEDICOES.md)**: registra las pruebas realizadas, con resultados, tiempos, versiones y los problemas encontrados en la instalación.
+
 ---
 
 ## Instalación técnica

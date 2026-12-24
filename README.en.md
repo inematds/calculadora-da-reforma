@@ -50,6 +50,36 @@ The Receita does not publish a ready-made installer: its GitHub releases contain
 
 > **Attention.** The Federal Revenue Service code has no force of law and no public support (Portaria Cotec nº 342/2026, art. 6º). Responsibility for the tax remains with whoever issues the invoice. The MIT license allows use of the code, but not the Federal Revenue Service name or symbols to suggest that a product is official. This kit is not official.
 
+## How much it costs
+
+The guide, the kit, and the Receita Federal code are free. On the easiest path, you use Claude Code or Codex, which come with a paid subscription: check the price on the official website. Without AI, your IT team runs everything with no software cost. The kit doesn't charge for use.
+
+- **🧠 AI:** Reads the kit, checks what's missing on your computer, runs the programs, and explains the result in plain English. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The Receita Federal calculators, the official engine test, and the service invoice PDF run on your computer, without using any AI.
+- **🔌 External service:** No paid APIs. The kit only uses the internet to verify and download the programs, for free. The calculation is done on your computer.
+
+## What’s in the kit
+
+This kit helps you check whether your system calculates CBS and IBS the same way as the Receita Federal's open-source program, item by item, before you issue the invoice. Here’s what you get:
+
+**The main pieces**
+
+- **[Official engine test](kit/scripts/teste_do_motor.py)**: compares your system's CBS and IBS with those from the tax agency's program and flags the items with a difference or an error.
+- **[CBS rate scenarios](kit/scripts/teste_do_motor.py)**: recalculates the same operation with the rates you choose and shows the total CBS and IBS for each one.
+- **[Sales spreadsheet template](kit/exemplos/minhas-vendas.csv)**: takes your sales, one line per item, with the tax codes, the tax base, and the tax your system calculated.
+- **[Calculator installer](kit/scripts/subir-calculadoras.sh)**: downloads, builds, and starts the tax agency's programs on your computer. The invoice PDF generator is only included if you have Go.
+- **[Source verification](kit/scripts/conferir-origem.sh)**: checks whether the initial versions on the Receita Federal's GitHub are the same ones recorded in the official ordinance.
+
+**What else is included**
+
+- **[Official example with a deliberate error](kit/exemplos/operacao-oficial.json)**: includes rice, beer, school tuition, and meat with the wrong code, plus the figures from a fictional system for comparison.
+- **[Real supermarket purchase](kit/exemplos/resposta-supermercado-janeiro-cbs-11-3.json)**: shows 121 lines from an invoice calculated for January 2027, with CBS at 8.8% and 11.3%.
+- **[Simples Nacional example](kit/exemplos/operacao-simples.json)**: includes a R$ 1,000 sale ready to calculate; the response from the tax agency's program also comes in the kit.
+- **[Fictional service invoice and its PDF](kit/exemplos/danfse-exemplo.pdf)**: shows the PDF that the tax agency's generator creates from a test invoice, with no legal validity.
+- **[Who it's for (in Portuguese)](kit/PARA-QUEM.md)**: explains the three programs and what individuals, businesses, developers, and accountants get out of them.
+- **[What's new in November 2026 (in Portuguese)](kit/NOVIDADES.md)**: gathers what changed in the tax reform and in the programs, with the date and a link to the source.
+- **[Measurements and pitfalls (in Portuguese)](kit/MEDICOES.md)**: records the tests performed, with results, timings, versions, and the problems found during installation.
+
 ---
 
 ## Technical installation

@@ -151,7 +151,7 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <body>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">🧮</span> Open calculator</a>
@@ -192,7 +192,7 @@
 </header>
 <main>
 <section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">In one sentence</span>
+<span class="kicker chip">What this kit is for</span>
 <p><strong>This kit explains and helps you get the three programs that the Receita Federal released on GitHub in November 2026 up and running:</strong> the CBS calculator (the new federal tax), the IBS calculator (the state and municipal tax), and the Selective Tax calculator (the one applied to products such as alcoholic drinks and cigarettes), for businesses outside Simples; the Simples Nacional calculator; and the service invoice PDF generator (DANFSe). It’s for businesses, accountants, developers, and anyone curious. The kit includes <strong>official engine test</strong>: the same operation calculated in your system and in the tax agency’s program, side by side, with any difference identified. Ask your AI to read the kit and show you the result. If you don’t use AI, give the kit to your IT team or system provider. It’s not a tax agency product: it’s an INEMA kit built on top of its open-source code (<a href="#base">see the sources</a>).</p>
 <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Open calculator: what was made open, who it’s for, testing the official engine, November updates, how to get started, free at inema.club" loading="lazy" src="../assets/banner-grade-en.jpg" style="width:100%;display:block"/></figure>
 </div></section>
@@ -276,6 +276,57 @@
 <div class="card"><h3>📌 For the developer</h3><p>Pin the engine version and record the date. Two versions have already been released in one week, and the repositories have a total of 35 open issues from the community.</p></div>
 </div>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the kit, and the Receita Federal code are free. On the easiest path, you use Claude Code or Codex, which come with a paid subscription: check the price on the official website. Without AI, your IT team runs everything with no software cost. The kit doesn't charge for use.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Reads the kit, checks what's missing on your computer, runs the programs, and explains the result in plain English. This uses up your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The Receita Federal calculators, the official engine test, and the service invoice PDF run on your computer, without using any AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>No paid APIs. The kit only uses the internet to verify and download the programs, for free. The calculation is done on your computer.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Paste the ready-made request into your AI, which reads the kit and shows you the plan</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in your open session</td></tr>
+<tr><td data-l="Step">Verify that the Receita Federal code is the original</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Download, build, and start the calculators on your computer</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">free</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Fill in the spreadsheet with your business's sales</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Calculate in the Receita Federal engine and compare with your system</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Explain in plain English the tax on each item and the reason for it</td><td data-l="Who does it">🧠 AI from your subscription</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in your open session</td></tr>
+</table></div>
+<p class="cu-n">If the AI runs the commands for you, the conversation also uses up your plan's limit; the scripts themselves don't call any AI.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you check whether your system calculates CBS and IBS the same way as the Receita Federal's open-source program, item by item, before you issue the invoice. You get everything in the list below. The kit is free and runs on your computer; it requires Python 3 and Java 25, and your AI uses each piece when you ask.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Official engine test</strong><span>compares your system's CBS and IBS with those from the tax agency's program and flags the items with a difference or an error.</span></div></li>
+<li><div><strong>CBS rate scenarios</strong><span>recalculates the same operation with the rates you choose and shows the total CBS and IBS for each one.</span></div></li>
+<li><div><strong>Sales spreadsheet template</strong><span>takes your sales, one line per item, with the tax codes, the tax base, and the tax your system calculated.</span></div></li>
+<li><div><strong>Calculator installer</strong><span>downloads, builds, and starts the tax agency's programs on your computer. The invoice PDF generator is only included if you have Go.</span></div></li>
+<li><div><strong>Source verification</strong><span>checks whether the initial versions on the Receita Federal's GitHub are the same ones recorded in the official ordinance.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What else is included</h3>
+<ul class="lista sim">
+<li><div><strong>Official example with a deliberate error</strong><span>includes rice, beer, school tuition, and meat with the wrong code, plus the figures from a fictional system for comparison.</span></div></li>
+<li><div><strong>Real supermarket purchase</strong><span>shows 121 lines from an invoice calculated for January 2027, with CBS at 8.8% and 11.3%.</span></div></li>
+<li><div><strong>Simples Nacional example</strong><span>includes a R$ 1,000 sale ready to calculate; the response from the tax agency's program also comes in the kit.</span></div></li>
+<li><div><strong>Fictional service invoice and its PDF</strong><span>shows the PDF that the tax agency's generator creates from a test invoice, with no legal validity.</span></div></li>
+<li><div><strong>Who it's for (in Portuguese)</strong><span>explains the three programs and what individuals, businesses, developers, and accountants get out of them.</span></div></li>
+<li><div><strong>What's new in November 2026 (in Portuguese)</strong><span>gathers what changed in the tax reform and in the programs, with the date and a link to the source.</span></div></li>
+<li><div><strong>Measurements and pitfalls (in Portuguese)</strong><span>records the tests performed, with results, timings, versions, and the problems found during installation.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap">
 <span class="chip">How to get started</span>
 <h2>Ask your AI <span class="amb">run the test</span></h2>
